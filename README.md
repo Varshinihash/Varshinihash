@@ -1,4 +1,5 @@
 ## Hi there 👋
+I'm a B.Tech ECE student with interests in Embedded Systems, IoT, AI, and Web Development.I'm passionate about building practical projects and exploring the intersection of hardware and software.
 
 <!--
 **Varshinihash/Varshinihash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
