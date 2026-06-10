@@ -15,7 +15,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-PROJECTS
-🔹Smart Accident Detection and Emergency Alert Systems - Arduino based safety project.
+## Projects
+
+### Smart Accident Detection and Emergency Alert System
+- Arduino-based vehicle safety system
+- Detects accidents using sensors
+- Sends emergency alerts automatically
+- Provides real time information using Arduino modules
 
 🌱 Currently learning and building projects in hardware-software systems.
