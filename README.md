@@ -15,3 +15,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+PROJECTS
+🔹Smart Accident Detection and Emergency Alert Systems - Arduino based safety project.
+
+🌱 Currently learning and building projects in hardware-software systems.
